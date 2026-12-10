@@ -5,84 +5,67 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bracelet Boutique</title>
 <style>
-body {
-  margin: 0;
-  font-family: Arial;
-  background: #fff0f3;
-  color: #633b46;
-  text-align: center;
-}
-header {
-  background: #f4c6d1;
-  padding: 25px;
-}
-h1 { color: #9b5268; }
-nav { padding: 15px; }
-nav a {
-  color: #713e50;
-  margin: 12px;
-  text-decoration: none;
-}
-.products {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 15px;
-  padding: 20px;
-}
-.product {
-  background: white;
-  padding: 20px;
-  border-radius: 15px;
-  width: 220px;
-}
-button {
-  background: #d987a1;
-  color: white;
-  border: 0;
-  padding: 12px 20px;
-  border-radius: 20px;
-}
+*{box-sizing:border-box}
+body{margin:0;background:#fff8fa;color:#684653;font-family:Arial,sans-serif}
+header{background:#f5dce6;padding:18px;text-align:center}
+header h1{font-family:Georgia,serif;font-size:30px;margin:8px}
+nav{text-align:center;padding:16px}
+nav a{color:#855568;text-decoration:none;margin:10px}
+.hero{background:#fceaf1;text-align:center;padding:55px 20px}
+.hero h2{font-size:29px}
+.hero p{line-height:1.8}
+button{background:#b96f89;color:white;border:0;border-radius:25px;padding:13px 25px;font-size:16px}
+.products{padding:25px 16px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:white;padding:12px;border-radius:18px;box-shadow:0 3px 12px #ead5df}
+.card img{width:100%;height:145px;object-fit:cover;border-radius:13px}
+.price{color:#b96f89;font-weight:bold}
+footer{background:#f5dce6;text-align:center;padding:22px;margin-top:25px}
 </style>
 </head>
 <body>
-
 <header>
-<h1>🎀 Bracelet Boutique</h1>
-<p>أناقتك تبدأ من التفاصيل الصغيرة ♡</p>
+<h1>♡ Bracelet Boutique ♡</h1>
+<p>Little details, big happiness</p>
 </header>
-
 <nav>
-<a href="index.html">الرئيسية</a>
-<a href="login.html">تسجيل الدخول</a>
-<a href="signup.html">إنشاء حساب</a>
+<a href="#">الرئيسية</a>
+<a href="#products">الأساور</a>
+<a href="#contact">تواصل معنا</a>
 </nav>
-
-<h2>تسوقي أجمل الأساور ✨</h2>
-
-<div class="products">
-<div class="product">
+<section class="hero">
+<h2>أساور تشبه ذوقك ✨</h2>
+<p>تفاصيل ناعمة تضيف لجمالك لمسة مميزة</p>
+<button onclick="document.getElementById('products').scrollIntoView()">اكتشفي المجموعة</button>
+</section>
+<section class="products" id="products">
+<h2>تسوقي أساورنا 🎀</h2>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500" alt="سوار أنيق">
 <h3>سوار اللؤلؤ</h3>
-<p>35 ريال</p>
-<button>اطلبي الآن</button>
+<p class="price">49 ر.س</p>
 </div>
-
-<div class="product">
-<h3>سوار الفراشة</h3>
-<p>45 ريال</p>
-<button>اطلبي الآن</button>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=500" alt="سوار ذهبي">
+<h3>السوار الذهبي</h3>
+<p class="price">39 ر.س</p>
 </div>
-
-<div class="product">
-<h3>سوار القلب</h3>
-<p>30 ريال</p>
-<button>اطلبي الآن</button>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=500" alt="سوار ناعم">
+<h3>سوار القلوب</h3>
+<p class="price">35 ر.س</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=500" alt="مجموعة أساور">
+<h3>مجموعة الأساور</h3>
+<p class="price">65 ر.س</p>
 </div>
 </div>
-
-<footer>
-<p>شكراً لزيارتكم متجرنا ♡</p>
+</section>
+<footer id="contact">
+<p>Bracelet Boutique ♡</p>
+<p>شكراً لزيارتكم</p>
 </footer>
-
 </body>
 </html>
