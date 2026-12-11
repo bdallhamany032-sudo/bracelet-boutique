@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -13,101 +14,131 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #fff9f7;
+  background: #fffafa;
   color: #62464b;
   text-align: center;
 }
 
 header {
-  background: linear-gradient(135deg, #f7dce3, #fcebed);
+  background: linear-gradient(135deg, #f8dfe6, #fff0f3);
   padding: 35px 15px;
 }
 
 header h1 {
-  color: #965d69;
   margin: 0;
-  letter-spacing: 1px;
+  color: #9b6374;
   font-size: 30px;
+  letter-spacing: 1px;
 }
 
 header p {
-  margin-bottom: 0;
-  color: #805c65;
+  color: #87636d;
+  margin: 10px 0 0;
+  font-size: 15px;
 }
 
 nav {
-  padding: 17px;
-  background: #fff0f1;
+  background: white;
+  padding: 17px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-shadow: 0 2px 10px #f0e2e5;
 }
 
 nav a {
-  color: #885763;
   text-decoration: none;
-  margin: 0 12px;
+  color: #956273;
+  font-size: 14px;
   font-weight: bold;
+  padding: 9px 15px;
+  border-radius: 25px;
+}
+
+nav a:hover {
+  background: #fce8ed;
 }
 
 .hero {
-  padding: 45px 18px 30px;
+  padding: 55px 20px;
+  background: #fff5f6;
 }
 
 .hero h2 {
-  color: #a66b78;
-  font-size: 25px;
+  color: #a66b7d;
+  font-size: 27px;
+  margin-bottom: 15px;
 }
 
 .hero p {
   line-height: 2;
-  max-width: 500px;
+  max-width: 480px;
   margin: auto;
+  color: #80636b;
 }
 
 .products {
-  padding: 20px 15px 45px;
+  padding: 35px 18px 55px;
 }
 
 .products h2 {
-  color: #a66b78;
+  color: #a66b7d;
   font-size: 25px;
+  margin-bottom: 28px;
 }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 20px;
   max-width: 700px;
-  margin: 25px auto;
+  margin: auto;
 }
 
 .card {
   background: white;
-  border-radius: 18px;
-  padding: 12px;
-  box-shadow: 0 4px 15px #eadadd;
-  transition: transform 0.2s;
+  border-radius: 20px;
+  padding: 13px;
+  box-shadow: 0 4px 18px #eadde0;
 }
 
 .card img {
   width: 100%;
-  height: 170px;
+  height: 175px;
   object-fit: cover;
-  border-radius: 13px;
+  border-radius: 15px;
 }
 
 .card h3 {
-  font-size: 16px;
   color: #76515b;
+  font-size: 16px;
+  margin: 14px 0 8px;
 }
 
 .price {
-  color: #a66b78;
+  color: #b36d83;
+  font-size: 17px;
   font-weight: bold;
 }
 
+.details-link {
+  display: inline-block;
+  background: #d991a7;
+  color: white;
+  text-decoration: none;
+  padding: 9px 18px;
+  border-radius: 22px;
+  font-size: 13px;
+  margin: 5px 0 8px;
+}
+
 footer {
-  background: #f5dce0;
-  padding: 25px;
-  color: #76515b;
+  background: #f7e2e7;
+  padding: 25px 15px;
+  color: #805c68;
+  line-height: 1.8;
 }
 
 @media (max-width: 380px) {
@@ -118,6 +149,10 @@ footer {
   .card img {
     height: 135px;
   }
+
+  nav {
+    gap: 4px;
+  }
 }
 </style>
 </head>
@@ -125,7 +160,7 @@ footer {
 <body>
 
 <header>
-  <h1>Bracelet Boutique</h1>
+  <h1>Bracelet Boutique 🎀</h1>
   <p>لمسة ناعمة تكمل أناقتك ♡</p>
 </header>
 
@@ -139,8 +174,9 @@ footer {
 <section class="hero" id="home">
   <h2>Elegance like no other ✨</h2>
   <p>
-    اكتشفي تشكيلتنا من الأساور الناعمة،
-    بتفاصيل اللؤلؤ والقلوب واللمسات الذهبية.
+    اكتشفي عالم الأناقة مع تشكيلتنا المختارة
+    من الأساور الناعمة، بتفاصيل اللؤلؤ
+    واللمسات الذهبية الجميلة.
   </p>
 </section>
 
@@ -150,45 +186,22 @@ footer {
   <div class="grid">
 
     <div class="card">
-
-<a href="details.html">
-<img
-src=https://images.unsplash.com/photo-1727859350557-3e4bd9bf1827?auto=format&fit=crop&w=800&q=80
-alt="سوار اللؤلؤ">
-</a>
-
-<h3>سوار اللؤلؤ</h3>
-
-<p class="price">49 ر.س</p>
-
-</div>
+      <a href="details.html">
+        <img src="https://images.unsplash.com/photo-1727859350557-3e4bd9bf1827?auto=format&fit=crop&w=800&q=80" alt="سوار اللؤلؤ">
+      </a>
+      <h3>سوار اللؤلؤ</h3>
+      <p class="price">49 ر.س</p>
+      <a class="details-link" href="details.html">عرض التفاصيل</a>
+    </div>
 
     <div class="card">
-      <img
-        src="https://images.unsplash.com/photo-1778000000743-87e855360c51?auto=format&fit=crop&w=800&q=80"
-        alt="أساور ذهبية">
+      <img src="https://images.unsplash.com/photo-1778000000743-87e855360c51?auto=format&fit=crop&w=800&q=80" alt="السوار الذهبي">
       <h3>السوار الذهبي</h3>
       <p class="price">39 ر.س</p>
     </div>
 
     <div class="card">
-
-<a href="details.html">
-<img
-src="https://images.unsplash.com/photo-1727859350557-3e4bd9bf1827?auto=format&fit=crop&w=800&q=80"
-alt="سوار اللؤلؤ">
-</a>
-
-<h3>سوار اللؤلؤ</h3>
-
-<p class="price">49 ر.س</p>
-
-</div>
-
-    <div class="card">
-      <img
-        src="https://images.unsplash.com/photo-1638332746391-a544ded83aa0?auto=format&fit=crop&w=800&q=80"
-        alt="سوار أبيض ناعم">
+      <img src="https://images.unsplash.com/photo-1638332746391-a544ded83aa0?auto=format&fit=crop&w=800&q=80" alt="طقم الأناقة">
       <h3>طقم الأناقة</h3>
       <p class="price">65 ر.س</p>
     </div>
@@ -197,8 +210,9 @@ alt="سوار اللؤلؤ">
 </section>
 
 <footer>
-  Bracelet Boutique ♡
+  <h3>Bracelet Boutique ♡</h3>
   <p>Thank you for visiting</p>
+  <p>جميع الحقوق محفوظة © 2026</p>
 </footer>
 
 </body>
