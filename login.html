@@ -1,60 +1,69 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تسجيل الدخول - Bracelet Boutique</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول | Bracelet Boutique</title>
 <style>
+* { box-sizing: border-box; }
 body {
-  background: #fff0f3;
-  font-family: Arial;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff7f8;
+  color: #573d45;
   text-align: center;
-  color: #713e50;
-  padding: 30px;
 }
-.box {
+header {
+  background: #f4c6d2;
+  padding: 22px;
+  font-size: 25px;
+  font-weight: bold;
+}
+.login-box {
   background: white;
-  max-width: 350px;
+  max-width: 380px;
   margin: 50px auto;
-  padding: 30px;
+  padding: 25px;
   border-radius: 20px;
+  box-shadow: 0 4px 15px #e8d5da;
 }
+h2 { color: #b66b83; }
 input {
-  display: block;
-  width: 90%;
-  padding: 12px;
-  margin: 15px auto;
-  border: 1px solid #e5b5c3;
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #e8c5d0;
   border-radius: 12px;
+  font-size: 16px;
 }
 button {
-  background: #d987a1;
+  background: #d98da5;
   color: white;
   border: none;
-  padding: 12px 35px;
-  border-radius: 20px;
+  padding: 13px 25px;
+  border-radius: 25px;
+  font-size: 17px;
+  margin-top: 10px;
 }
-a { color: #b85f7c; }
+a {
+  display: block;
+  color: #a45b75;
+  margin: 18px;
+}
 </style>
 </head>
 <body>
-
-<div class="box">
-<h1>🎀 Bracelet Boutique</h1>
-<h2>أهلاً بعودتك ♡</h2>
-<p>تسجيل الدخول</p>
-
-<form>
-<input type="email" placeholder="البريد الإلكتروني">
-<input type="password" placeholder="كلمة المرور">
-<button type="button">دخول</button>
+<header>Bracelet Boutique 🎀</header>
+<div class="login-box">
+<h2>تسجيل الدخول</h2>
+<form onsubmit="event.preventDefault(); alert('أهلًا بكِ في متجرنا!');">
+<input type="text" placeholder="اسم المستخدم" required>
+<input type="password" placeholder="كلمة المرور" required>
+<button type="submit">تسجيل الدخول</button>
 </form>
-
-<p>ليس لديك حساب؟</p>
 <a href="signup.html">إنشاء حساب جديد</a>
-<br><br>
-<a href="index.html">العودة للرئيسية</a>
+<a href="index.html">العودة إلى المتجر</a>
 </div>
-
 </body>
 </html>
